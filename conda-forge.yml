@@ -7,8 +7,8 @@ github:
   tooling_branch_name: main
 test: native_and_emulated
 noarch_platforms:
-  - linux_64
-  - osx_64
-  - win_64
+- linux_64
+- osx_64
+- win_64
 bot:
-  inspection: 
+  inspection: disabled
